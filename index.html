@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jessica Thomas — Filmmaker Portfolio</title> <!-- EDIT ME: Put your name -->
+  <meta name="description" content="Director/Editor portfolio" />
+  <!-- Use your uploaded CSS (040054_style.css) -->
+  <link rel="stylesheet" href="040054_style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <style>
+    /* Minimal additions to support the project grid/cards from the filmmaker template */
+    :root{
+      --card:#141416;--line:#202024;--radius:16px;--text:#e7e7e7;--muted:#b9b9b9;
+      --max:1100px;
+    }
+    .container{max-width:var(--max);margin:auto;padding:24px}
+    .section-top{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}
+    .section-top h2{font-size:22px;margin:0;color:#fff}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media (max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+    .thumb{position:relative;aspect-ratio:16/9;background:#111}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .role-pill{position:absolute;left:10px;top:10px;font-size:12px;background:rgba(0,0,0,.55);color:#fff;padding:4px 8px;border-radius:999px}
+    .card-body{padding:12px 14px}
+    .card h3{margin:0 0 6px;font-size:16px;color:#fff}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    .card-actions{margin-top:auto;padding:0 14px 14px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--text)}
+    .btn:hover{border-color:#b74b4b}
+    .reel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;margin-top:18px}
+    .reel iframe{width:100%;height:100%;border:0}
+    .social a{color:#fff;margin-right:14px}
+    footer .text span{display:block}
+  </style>
+</head>
+<body>
+
+  <!-- Responsive NAV from Olivia template -->
+  <nav>
+    <div class="nav-container">
+      
+      <div class="links">
+        <div class="link" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="100"><a href="#reel">Reel</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200"><a href="#projects">Projects</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="300"><a href="#about">About</a></div>
+        <div class="link" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="400"><a href="#contact">Contact</a></div>
+      </div>
+      <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+    <div class="dropdown">
+      <div class="links">
+        <a href="#reel">Reel</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / REEL -->
+  <section class="main-container" id="reel">
+    
+    <div class="content">
+      <h1 data-aos="fade-left" data-aos-duration="1100" data-aos-delay="700">
+        Hey I'm <span>Jessica Thomas</span> <!-- EDIT ME: Your name -->
+      </h1>
+
+      <div class="typewriter" data-aos="fade-right" data-aos-duration="1100" data-aos-delay="900">
+        I'm a <span class="typewriter-text"></span><label>|</label>
+        <!-- EDIT ME: Set the rotating titles inside script.js if needed -->
+      </div>
+
+      <p data-aos="flip-up" data-aos-duration="1100" data-aos-delay="1100">
+        <!-- EDIT ME: Short bio -->
+        Narrative & Documentary filmmaker focusing on character-driven stories and documentaries.
+      </p>
+
+      <div class="social-links" style="margin-top:14px">
+        <!-- EDIT ME: Social links -->
+        <a href="https://www.facebook.com/jessica.thomas.976888/"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.youtube.com/@jessicathomas2025"><i class="fa-brands fa-youtube"></i></a>
+        <a href="mailto:jonphill08@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="container" id="projects" aria-labelledby="proj-title">
+    <div class="section-top">
+      <h2 id="proj-title">Selected Work</h2>
+      <!-- EDIT ME: Link to a playlist or channel -->
+      <a class="btn" href="https://www.youtube.com/@jessicathomas2025" target="_blank" rel="noopener">All Videos ↗</a>
+    </div>
+
+    <div class="grid">
+      <!-- PROJECT CARD 1 -->
+      <article class="card" data-aos="fade-up" data-aos-duration="800">
+        <div class="thumb">
+          <!-- EDIT ME: Replace with your film still -->
+          <img src="Dear ME.png" alt="Project still">
+          <span class="role-pill">Director • Editor</span> <!-- EDIT ME: Roles -->
+        </div>
+        <div class="card-body">
+          <h3>Dear Me</h3> <!-- EDIT ME -->
+          <div class="meta">Short Film Documentary • 1:35</div> <!-- EDIT ME -->
+          <p>One–two sentence description of the film, style, festival wins, etc.</p> <!-- EDIT ME -->
+        </div>
+        <div class="card-actions">
+          <a class="btn" href="https://www.youtube.com/watch?v=Oo0VwZy-iGQ" target="_blank" rel="noopener">Watch ↗</a> <!-- EDIT ME -->
+        </div>
+      </article>
+
+      <!-- PROJECT CARD 2 -->
+      <article class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+        <div class="thumb">
+          <img src="The Filmmaker.png" alt="Project still"> <!-- EDIT ME -->
+          <span class="role-pill">Director</span> <!-- EDIT ME -->
+        </div>
+        <div class="card-body">
+          <h3>The Filmmaker</h3> <!-- EDIT ME -->
+          <div class="meta">Short Film Documentary • 2:13</div> <!-- EDIT ME -->
+          <p>Short description focused on your contribution and result.</p> <!-- EDIT ME -->
+        </div>
+        <div class="card-actions">
+          <a class="btn" href="https://www.youtube.com/watch?v=fXDuITRQurY" target="_blank" rel="noopener">Watch ↗</a> <!-- EDIT ME -->
+        </div>
+      </article>
+
+      <!-- PROJECT CARD 3 -->
+      <article class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+        <div class="thumb">
+          <img src="Fractured Reality.png" alt="Project still"> <!-- EDIT ME -->
+          <span class="role-pill">Editor</span> <!-- EDIT ME -->
+        </div>
+        <div class="card-body">
+          <h3>Fractured Reality</h3> <!-- EDIT ME -->
+          <div class="meta">Short Film • 1:53</div> <!-- EDIT ME -->
+          <p>What stands out: performance, lighting, edit rhythm, etc.</p> <!-- EDIT ME -->
+        </div>
+        <div class="card-actions">
+          <a class="btn" href="https://youtu.be/tJS9k8fiqFE?si=L8yWMwmPKSmTyb1x" target="_blank" rel="noopener">Watch ↗</a> <!-- EDIT ME -->
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="content">
+      <div class="title" data-aos="fade-up" data-aos-duration="1100"><span>About Me</span></div>
+      <div class="about-details">
+        <div class="left" data-aos="fade-right" data-aos-duration="1100" data-aos-delay="100">
+          <!-- EDIT ME: Could be a behind-the-scenes photo -->
+          <img src="JessicaThomas.jpg" alt="About photo" />
+        </div>
+        <div class="right">
+          <div class="topic" data-aos="fade-left" data-aos-duration="1100" data-aos-delay="200">
+            Filmmaking is my passion
+          </div>
+          <p data-aos="fade-right" data-aos-duration="1100" data-aos-delay="400">
+            <!-- EDIT ME: Your full bio: location, focus/clients, festivals, awards, and style. -->
+            Based in Paden City, WV, I direct and edit narrative shorts and documentaries.
+          </p>
+          <div class="button" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="600">
+            <!-- EDIT ME: Link to your PDF resume -->
+            <a href="resume.pdf"><button>Download CV</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="content">
+      <div class="title" data-aos="fade-up" data-aos-duration="1100"><span>Contact Me</span></div>
+      <div class="text">
+        <div class="topic" data-aos="fade-right" data-aos-duration="1100" data-aos-delay="200">Have a project?</div>
+        <p data-aos="fade-left" data-aos-duration="1100" data-aos-delay="400">
+          For collaborations, commissions, and festival screeners, email me or DM on socials.
+        </p>
+        <p><strong>Email:</strong> <a href="mailto:jonphill08@gmail.com">jonphill08@gmail.com</a> <!-- EDIT ME --></p>
+        <div class="social" aria-label="Social links" style="margin-top:10px">
+          <!-- EDIT ME: Socials -->
+          <a href="https://facebook.com/yourname" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://youtube.com/yourchannel" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="text">
+      <span>© <script>document.write(new Date().getFullYear());</script> Jonathan "Jessica Thomas" Phillips | Shot on Canon • Cut in Kdenlive</span> <!-- EDIT ME -->
+    </div>
+  </footer>
+
+  <!-- JS: your uploaded script plus AOS init -->
+  <script src="040049_script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init({offset:0});</script>
+</body>
+</html>
